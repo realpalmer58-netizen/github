@@ -1,0 +1,54 @@
+body{
+background-image: url(download.jpg);
+background-position: 10px;
+background-size: cover;
+background-attachment: fixed;
+background-repeat: no-repeat;
+padding: 20px;
+font-size: 20px;
+
+}
+h1{
+color: #FAF20B;
+text-align: center;
+font-family: BBH Sans Bogle;
+border: solid;
+border-radius: 20px;
+border-color: gold;
+background-color:#000000;
+
+}
+
+
+#p1{
+color:#F83234 ;
+font-family: ;
+
+}
+#p2{
+
+    color:#FE9900 ;
+font-family: ;
+}
+#p3{
+
+  color:#FFEA01 ;
+font-family: ;  
+}
+#p4{
+
+    color:#01FF0E ;
+font-family: ;
+}
+#p5{
+    color:#01AAFF ;
+font-family: ;
+}
+#p6{
+    color:#C401FF ;
+font-family: ;
+}
+#p7{
+    color:#FF0156 ;
+font-family: ;
+}
